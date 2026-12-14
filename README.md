@@ -106,4 +106,4 @@ open docs/index.html
 ---
 
 ## Author & Context
-Built by **Arushi Singh** (UW Foster School of Business — MSIS) as an end-to-end applied ML & AI product initiative bridging causal experimentation, LLM evaluation, and pre-publish product design.
+Built by **Arushi Singh** as an end-to-end applied ML & AI product initiative bridging causal experimentation, LLM evaluation, and pre-publish product design.
