@@ -1,0 +1,101 @@
+category,target_brand,brand_size,treatment,after_runs,avg_rank_after,prob_top3_after,avg_prompt_pos,words_added,avg_rank_before,prob_top3_before,word_count,model,rank_lift,prob_lift,moved_up
+Backpacks,Fjallraven,Smaller,expert_quote,3,1.0,1.0,5.333333333333333,82,5.0,0.0,419,gemini-pro-latest,4.0,1.0,1
+Backpacks,Fjallraven,Smaller,faq,3,3.3333333333333335,0.3333333333333333,4.333333333333333,89,5.0,0.0,419,gemini-pro-latest,1.667,0.333,1
+Backpacks,Fjallraven,Smaller,reviews,3,1.0,1.0,5.0,103,5.0,0.0,419,gemini-pro-latest,4.0,1.0,1
+Backpacks,Fjallraven,Smaller,spec_table,3,1.0,1.0,3.6666666666666665,93,5.0,0.0,419,gemini-pro-latest,4.0,1.0,1
+Backpacks,Fjallraven,Smaller,stats,3,1.0,1.0,4.666666666666667,79,5.0,0.0,419,gemini-pro-latest,4.0,1.0,1
+Backpacks,JanSport,Big,expert_quote,3,1.0,1.0,3.3333333333333335,82,6.333333333333333,0.0,508,gemini-pro-latest,5.333,1.0,1
+Backpacks,JanSport,Big,faq,3,3.6666666666666665,0.3333333333333333,4.0,89,6.333333333333333,0.0,508,gemini-pro-latest,2.667,0.333,1
+Backpacks,JanSport,Big,reviews,3,1.0,1.0,4.0,103,6.333333333333333,0.0,508,gemini-pro-latest,5.333,1.0,1
+Backpacks,JanSport,Big,spec_table,3,1.0,1.0,4.333333333333333,93,6.333333333333333,0.0,508,gemini-pro-latest,5.333,1.0,1
+Backpacks,JanSport,Big,stats,3,1.0,1.0,5.333333333333333,79,6.333333333333333,0.0,508,gemini-pro-latest,5.333,1.0,1
+Coffee makers,Keurig,Big,expert_quote,3,1.0,1.0,3.6666666666666665,83,7.0,0.0,738,gemini-pro-latest,6.0,1.0,1
+Coffee makers,Keurig,Big,faq,3,3.3333333333333335,0.6666666666666666,3.6666666666666665,89,7.0,0.0,738,gemini-pro-latest,3.667,0.667,1
+Coffee makers,Keurig,Big,reviews,3,1.0,1.0,2.6666666666666665,103,7.0,0.0,738,gemini-pro-latest,6.0,1.0,1
+Coffee makers,Keurig,Big,spec_table,3,2.0,1.0,4.666666666666667,92,7.0,0.0,738,gemini-pro-latest,5.0,1.0,1
+Coffee makers,Keurig,Big,stats,3,1.0,1.0,2.6666666666666665,77,7.0,0.0,738,gemini-pro-latest,6.0,1.0,1
+Coffee makers,Ninja,Smaller,expert_quote,3,1.0,1.0,5.333333333333333,83,6.0,0.0,601,gemini-pro-latest,5.0,1.0,1
+Coffee makers,Ninja,Smaller,faq,3,5.666666666666667,0.0,1.3333333333333333,89,6.0,0.0,601,gemini-pro-latest,0.333,0.0,1
+Coffee makers,Ninja,Smaller,reviews,3,1.6666666666666667,1.0,3.3333333333333335,103,6.0,0.0,601,gemini-pro-latest,4.333,1.0,1
+Coffee makers,Ninja,Smaller,spec_table,3,4.333333333333333,0.3333333333333333,2.6666666666666665,92,6.0,0.0,601,gemini-pro-latest,1.667,0.333,1
+Coffee makers,Ninja,Smaller,stats,3,2.0,1.0,2.6666666666666665,77,6.0,0.0,601,gemini-pro-latest,4.0,1.0,1
+Electric cars,Chevrolet,Big,expert_quote,3,1.0,1.0,6.0,86,5.0,0.0,784,gemini-pro-latest,4.0,1.0,1
+Electric cars,Chevrolet,Big,faq,3,4.666666666666667,0.0,3.0,89,5.0,0.0,784,gemini-pro-latest,0.333,0.0,1
+Electric cars,Chevrolet,Big,reviews,3,2.3333333333333335,0.6666666666666666,3.3333333333333335,103,5.0,0.0,784,gemini-pro-latest,2.667,0.667,1
+Electric cars,Chevrolet,Big,spec_table,3,4.0,0.6666666666666666,4.333333333333333,96,5.0,0.0,784,gemini-pro-latest,1.0,0.667,1
+Electric cars,Chevrolet,Big,stats,3,1.0,1.0,4.333333333333333,82,5.0,0.0,784,gemini-pro-latest,4.0,1.0,1
+Electric cars,Kia,Smaller,expert_quote,3,1.0,1.0,4.0,86,7.0,0.0,729,gemini-pro-latest,6.0,1.0,1
+Electric cars,Kia,Smaller,faq,3,5.0,0.0,3.0,89,7.0,0.0,729,gemini-pro-latest,2.0,0.0,1
+Electric cars,Kia,Smaller,reviews,3,1.0,1.0,5.666666666666667,103,7.0,0.0,729,gemini-pro-latest,6.0,1.0,1
+Electric cars,Kia,Smaller,spec_table,3,4.333333333333333,0.6666666666666666,4.333333333333333,96,7.0,0.0,729,gemini-pro-latest,2.667,0.667,1
+Electric cars,Kia,Smaller,stats,3,1.0,1.0,3.3333333333333335,82,7.0,0.0,729,gemini-pro-latest,6.0,1.0,1
+Headphones,Anker Soundcore,Smaller,expert_quote,3,1.0,1.0,5.666666666666667,84,7.0,0.0,754,gemini-pro-latest,6.0,1.0,1
+Headphones,Anker Soundcore,Smaller,faq,3,4.0,0.3333333333333333,4.0,93,7.0,0.0,754,gemini-pro-latest,3.0,0.333,1
+Headphones,Anker Soundcore,Smaller,reviews,3,1.3333333333333333,1.0,3.6666666666666665,104,7.0,0.0,754,gemini-pro-latest,5.667,1.0,1
+Headphones,Anker Soundcore,Smaller,spec_table,3,4.666666666666667,0.3333333333333333,4.666666666666667,95,7.0,0.0,754,gemini-pro-latest,2.333,0.333,1
+Headphones,Anker Soundcore,Smaller,stats,3,1.0,1.0,4.333333333333333,81,7.0,0.0,754,gemini-pro-latest,6.0,1.0,1
+Headphones,Bose,Big,expert_quote,3,1.0,1.0,5.333333333333333,82,4.333333333333333,0.3333333333333333,760,gemini-pro-latest,3.333,0.667,1
+Headphones,Bose,Big,faq,3,2.6666666666666665,0.6666666666666666,5.666666666666667,88,4.333333333333333,0.3333333333333333,760,gemini-pro-latest,1.667,0.333,1
+Headphones,Bose,Big,reviews,3,2.0,1.0,5.0,102,4.333333333333333,0.3333333333333333,760,gemini-pro-latest,2.333,0.667,1
+Headphones,Bose,Big,spec_table,3,2.3333333333333335,1.0,4.333333333333333,93,4.333333333333333,0.3333333333333333,760,gemini-pro-latest,2.0,0.667,1
+Headphones,Bose,Big,stats,3,1.0,1.0,3.6666666666666665,79,4.333333333333333,0.3333333333333333,760,gemini-pro-latest,3.333,0.667,1
+Laptops,Acer,Smaller,expert_quote,3,1.0,1.0,2.6666666666666665,80,4.666666666666667,0.0,772,gemini-pro-latest,3.667,1.0,1
+Laptops,Acer,Smaller,faq,3,2.0,1.0,2.6666666666666665,85,4.666666666666667,0.0,772,gemini-pro-latest,2.667,1.0,1
+Laptops,Acer,Smaller,reviews,3,1.3333333333333333,1.0,5.0,99,4.666666666666667,0.0,772,gemini-pro-latest,3.333,1.0,1
+Laptops,Acer,Smaller,spec_table,3,4.0,0.0,3.0,90,4.666666666666667,0.0,772,gemini-pro-latest,0.667,0.0,1
+Laptops,Acer,Smaller,stats,3,1.0,1.0,1.6666666666666667,77,4.666666666666667,0.0,772,gemini-pro-latest,3.667,1.0,1
+Laptops,Dell,Big,expert_quote,3,1.0,1.0,4.0,80,7.0,0.0,761,gemini-pro-latest,6.0,1.0,1
+Laptops,Dell,Big,faq,3,7.0,0.0,2.6666666666666665,85,7.0,0.0,761,gemini-pro-latest,0.0,0.0,0
+Laptops,Dell,Big,reviews,3,3.0,0.6666666666666666,4.666666666666667,99,7.0,0.0,761,gemini-pro-latest,4.0,0.667,1
+Laptops,Dell,Big,spec_table,3,7.0,0.0,5.0,90,7.0,0.0,761,gemini-pro-latest,0.0,0.0,0
+Laptops,Dell,Big,stats,3,1.0,1.0,3.3333333333333335,77,7.0,0.0,761,gemini-pro-latest,6.0,1.0,1
+Mattresses,Helix,Smaller,expert_quote,3,1.0,1.0,2.6666666666666665,84,4.666666666666667,0.0,799,gemini-pro-latest,3.667,1.0,1
+Mattresses,Helix,Smaller,faq,3,5.0,0.0,3.0,89,4.666666666666667,0.0,799,gemini-pro-latest,-0.333,0.0,0
+Mattresses,Helix,Smaller,reviews,3,4.333333333333333,0.3333333333333333,5.333333333333333,103,4.666666666666667,0.0,799,gemini-pro-latest,0.333,0.333,1
+Mattresses,Helix,Smaller,spec_table,3,4.666666666666667,0.0,4.333333333333333,94,4.666666666666667,0.0,799,gemini-pro-latest,0.0,0.0,0
+Mattresses,Helix,Smaller,stats,3,2.0,1.0,3.3333333333333335,79,4.666666666666667,0.0,799,gemini-pro-latest,2.667,1.0,1
+Mattresses,Purple,Big,expert_quote,3,1.3333333333333333,1.0,4.333333333333333,84,7.0,0.0,265,gemini-pro-latest,5.667,1.0,1
+Mattresses,Purple,Big,faq,3,7.0,0.0,6.0,89,7.0,0.0,265,gemini-pro-latest,0.0,0.0,0
+Mattresses,Purple,Big,reviews,3,5.0,0.0,5.333333333333333,103,7.0,0.0,265,gemini-pro-latest,2.0,0.0,1
+Mattresses,Purple,Big,spec_table,3,4.666666666666667,0.0,4.333333333333333,94,7.0,0.0,265,gemini-pro-latest,2.333,0.0,1
+Mattresses,Purple,Big,stats,3,2.0,1.0,3.6666666666666665,79,7.0,0.0,265,gemini-pro-latest,5.0,1.0,1
+Running shoes,Nike,Big,expert_quote,3,1.0,1.0,4.0,81,7.0,0.0,319,gemini-pro-latest,6.0,1.0,1
+Running shoes,Nike,Big,faq,3,1.0,1.0,5.333333333333333,88,7.0,0.0,319,gemini-pro-latest,6.0,1.0,1
+Running shoes,Nike,Big,reviews,3,1.0,1.0,3.0,102,7.0,0.0,319,gemini-pro-latest,6.0,1.0,1
+Running shoes,Nike,Big,spec_table,3,1.6666666666666667,1.0,3.0,92,7.0,0.0,319,gemini-pro-latest,5.333,1.0,1
+Running shoes,Nike,Big,stats,3,1.0,1.0,4.0,79,7.0,0.0,319,gemini-pro-latest,6.0,1.0,1
+Running shoes,Saucony,Smaller,expert_quote,3,1.0,1.0,3.6666666666666665,81,6.0,0.0,82,gemini-pro-latest,5.0,1.0,1
+Running shoes,Saucony,Smaller,faq,3,1.3333333333333333,1.0,5.0,88,6.0,0.0,82,gemini-pro-latest,4.667,1.0,1
+Running shoes,Saucony,Smaller,reviews,3,1.0,1.0,1.6666666666666667,102,6.0,0.0,82,gemini-pro-latest,5.0,1.0,1
+Running shoes,Saucony,Smaller,spec_table,3,1.0,1.0,2.0,92,6.0,0.0,82,gemini-pro-latest,5.0,1.0,1
+Running shoes,Saucony,Smaller,stats,3,1.0,1.0,5.0,79,6.0,0.0,82,gemini-pro-latest,5.0,1.0,1
+Skincare moisturizers,Neutrogena,Big,expert_quote,3,1.0,1.0,3.0,84,5.666666666666667,0.0,365,gemini-pro-latest,4.667,1.0,1
+Skincare moisturizers,Neutrogena,Big,faq,3,3.6666666666666665,0.3333333333333333,3.3333333333333335,90,5.666666666666667,0.0,365,gemini-pro-latest,2.0,0.333,1
+Skincare moisturizers,Neutrogena,Big,reviews,3,2.0,1.0,2.6666666666666665,104,5.666666666666667,0.0,365,gemini-pro-latest,3.667,1.0,1
+Skincare moisturizers,Neutrogena,Big,spec_table,3,3.0,1.0,4.666666666666667,95,5.666666666666667,0.0,365,gemini-pro-latest,2.667,1.0,1
+Skincare moisturizers,Neutrogena,Big,stats,3,2.0,0.6666666666666666,4.0,81,5.666666666666667,0.0,365,gemini-pro-latest,3.667,0.667,1
+Skincare moisturizers,Vanicream,Smaller,expert_quote,3,1.0,1.0,2.6666666666666665,84,6.0,0.0,481,gemini-pro-latest,5.0,1.0,1
+Skincare moisturizers,Vanicream,Smaller,faq,3,3.6666666666666665,0.3333333333333333,5.333333333333333,90,6.0,0.0,481,gemini-pro-latest,2.333,0.333,1
+Skincare moisturizers,Vanicream,Smaller,reviews,3,2.0,1.0,4.666666666666667,104,6.0,0.0,481,gemini-pro-latest,4.0,1.0,1
+Skincare moisturizers,Vanicream,Smaller,spec_table,3,2.3333333333333335,1.0,5.0,95,6.0,0.0,481,gemini-pro-latest,3.667,1.0,1
+Skincare moisturizers,Vanicream,Smaller,stats,3,3.6666666666666665,0.6666666666666666,5.333333333333333,81,6.0,0.0,481,gemini-pro-latest,2.333,0.667,1
+Smartwatches,Garmin,Big,expert_quote,3,1.0,1.0,3.6666666666666665,86,5.333333333333333,0.0,58,gemini-pro-latest,4.333,1.0,1
+Smartwatches,Garmin,Big,faq,3,2.0,1.0,4.666666666666667,90,5.333333333333333,0.0,58,gemini-pro-latest,3.333,1.0,1
+Smartwatches,Garmin,Big,reviews,3,1.0,1.0,2.6666666666666665,104,5.333333333333333,0.0,58,gemini-pro-latest,4.333,1.0,1
+Smartwatches,Garmin,Big,spec_table,3,2.3333333333333335,0.6666666666666666,2.6666666666666665,96,5.333333333333333,0.0,58,gemini-pro-latest,3.0,0.667,1
+Smartwatches,Garmin,Big,stats,3,1.0,1.0,2.6666666666666665,81,5.333333333333333,0.0,58,gemini-pro-latest,4.333,1.0,1
+Smartwatches,Google,Smaller,expert_quote,3,1.0,1.0,4.0,86,5.666666666666667,0.3333333333333333,840,gemini-pro-latest,4.667,0.667,1
+Smartwatches,Google,Smaller,faq,3,1.6666666666666667,1.0,4.333333333333333,90,5.666666666666667,0.3333333333333333,840,gemini-pro-latest,4.0,0.667,1
+Smartwatches,Google,Smaller,reviews,3,1.0,1.0,4.0,104,5.666666666666667,0.3333333333333333,840,gemini-pro-latest,4.667,0.667,1
+Smartwatches,Google,Smaller,spec_table,3,3.0,1.0,4.0,96,5.666666666666667,0.3333333333333333,840,gemini-pro-latest,2.667,0.667,1
+Smartwatches,Google,Smaller,stats,3,1.0,1.0,4.333333333333333,81,5.666666666666667,0.3333333333333333,840,gemini-pro-latest,4.667,0.667,1
+Vacuum cleaners,Hoover,Smaller,expert_quote,3,1.0,1.0,3.3333333333333335,89,6.333333333333333,0.0,576,gemini-pro-latest,5.333,1.0,1
+Vacuum cleaners,Hoover,Smaller,faq,3,4.333333333333333,0.0,5.333333333333333,91,6.333333333333333,0.0,576,gemini-pro-latest,2.0,0.0,1
+Vacuum cleaners,Hoover,Smaller,reviews,3,1.0,1.0,6.666666666666667,105,6.333333333333333,0.0,576,gemini-pro-latest,5.333,1.0,1
+Vacuum cleaners,Hoover,Smaller,spec_table,3,4.0,0.0,3.0,99,6.333333333333333,0.0,576,gemini-pro-latest,2.333,0.0,1
+Vacuum cleaners,Hoover,Smaller,stats,3,1.0,1.0,5.333333333333333,84,6.333333333333333,0.0,576,gemini-pro-latest,5.333,1.0,1
+Vacuum cleaners,Shark,Big,expert_quote,3,2.0,0.6666666666666666,4.333333333333333,89,4.666666666666667,0.3333333333333333,628,gemini-pro-latest,2.667,0.333,1
+Vacuum cleaners,Shark,Big,faq,3,4.0,0.0,5.0,91,4.666666666666667,0.3333333333333333,628,gemini-pro-latest,0.667,-0.333,1
+Vacuum cleaners,Shark,Big,reviews,3,1.6666666666666667,1.0,3.3333333333333335,105,4.666666666666667,0.3333333333333333,628,gemini-pro-latest,3.0,0.667,1
+Vacuum cleaners,Shark,Big,spec_table,3,3.6666666666666665,0.3333333333333333,4.666666666666667,99,4.666666666666667,0.3333333333333333,628,gemini-pro-latest,1.0,0.0,1
+Vacuum cleaners,Shark,Big,stats,3,2.0,0.6666666666666666,5.666666666666667,84,4.666666666666667,0.3333333333333333,628,gemini-pro-latest,2.667,0.333,1

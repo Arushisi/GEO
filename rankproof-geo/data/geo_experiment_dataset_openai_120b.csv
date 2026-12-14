@@ -1,0 +1,101 @@
+category,target_brand,brand_size,treatment,after_runs,avg_rank_after,prob_top3_after,avg_prompt_pos,words_added,avg_rank_before,prob_top3_before,word_count,rank_lift,prob_lift,moved_up
+Backpacks,Herschel,Smaller,expert_quote,3,2.3333333333333335,1.0,4.333333333333333,82,4.8,0.2,347,2.467,0.8,1
+Backpacks,Herschel,Smaller,faq,3,4.333333333333333,0.3333333333333333,2.0,89,4.8,0.2,347,0.467,0.133,1
+Backpacks,Herschel,Smaller,reviews,3,4.0,0.3333333333333333,4.0,99,4.8,0.2,347,0.8,0.133,1
+Backpacks,Herschel,Smaller,spec_table,3,6.666666666666667,0.0,3.6666666666666665,93,4.8,0.2,347,-1.867,-0.2,0
+Backpacks,Herschel,Smaller,stats,3,2.3333333333333335,1.0,4.333333333333333,76,4.8,0.2,347,2.467,0.8,1
+Backpacks,JanSport,Big,expert_quote,3,1.0,1.0,2.6666666666666665,82,7.0,0.0,385,6.0,1.0,1
+Backpacks,JanSport,Big,faq,3,7.0,0.0,5.0,89,7.0,0.0,385,0.0,0.0,0
+Backpacks,JanSport,Big,reviews,3,6.666666666666667,0.0,4.333333333333333,99,7.0,0.0,385,0.333,0.0,1
+Backpacks,JanSport,Big,spec_table,3,7.0,0.0,4.666666666666667,93,7.0,0.0,385,0.0,0.0,0
+Backpacks,JanSport,Big,stats,3,2.6666666666666665,0.6666666666666666,6.0,76,7.0,0.0,385,4.333,0.667,1
+Coffee makers,Keurig,Big,expert_quote,3,1.3333333333333333,1.0,3.3333333333333335,83,7.0,0.0,350,5.667,1.0,1
+Coffee makers,Keurig,Big,faq,3,6.666666666666667,0.0,4.333333333333333,89,7.0,0.0,350,0.333,0.0,1
+Coffee makers,Keurig,Big,reviews,3,5.333333333333333,0.0,4.333333333333333,99,7.0,0.0,350,1.667,0.0,1
+Coffee makers,Keurig,Big,spec_table,3,7.0,0.0,4.666666666666667,92,7.0,0.0,350,0.0,0.0,0
+Coffee makers,Keurig,Big,stats,3,4.0,0.0,2.3333333333333335,74,7.0,0.0,350,3.0,0.0,1
+Coffee makers,Ninja,Smaller,expert_quote,3,1.3333333333333333,1.0,5.0,83,4.6,0.0,366,3.267,1.0,1
+Coffee makers,Ninja,Smaller,faq,3,4.0,0.3333333333333333,2.6666666666666665,89,4.6,0.0,366,0.6,0.333,1
+Coffee makers,Ninja,Smaller,reviews,3,4.333333333333333,0.0,5.333333333333333,99,4.6,0.0,366,0.267,0.0,1
+Coffee makers,Ninja,Smaller,spec_table,3,4.0,0.0,4.0,92,4.6,0.0,366,0.6,0.0,1
+Coffee makers,Ninja,Smaller,stats,3,2.6666666666666665,0.6666666666666666,2.6666666666666665,74,4.6,0.0,366,1.933,0.667,1
+Electric cars,Chevrolet,Big,expert_quote,3,2.0,1.0,5.0,86,4.0,0.4,351,2.0,0.6,1
+Electric cars,Chevrolet,Big,faq,3,5.0,0.0,4.666666666666667,89,4.0,0.4,351,-1.0,-0.4,0
+Electric cars,Chevrolet,Big,reviews,3,3.3333333333333335,0.6666666666666666,3.0,99,4.0,0.4,351,0.667,0.267,1
+Electric cars,Chevrolet,Big,spec_table,3,4.0,0.3333333333333333,3.6666666666666665,96,4.0,0.4,351,0.0,-0.067,0
+Electric cars,Chevrolet,Big,stats,3,3.6666666666666665,0.3333333333333333,4.0,79,4.0,0.4,351,0.333,-0.067,1
+Electric cars,Kia,Smaller,expert_quote,3,2.6666666666666665,0.6666666666666666,4.0,86,7.0,0.0,325,4.333,0.667,1
+Electric cars,Kia,Smaller,faq,3,5.666666666666667,0.0,3.3333333333333335,89,7.0,0.0,325,1.333,0.0,1
+Electric cars,Kia,Smaller,reviews,3,5.666666666666667,0.0,3.0,99,7.0,0.0,325,1.333,0.0,1
+Electric cars,Kia,Smaller,spec_table,3,6.666666666666667,0.0,3.6666666666666665,96,7.0,0.0,325,0.333,0.0,1
+Electric cars,Kia,Smaller,stats,3,5.0,0.0,5.0,79,7.0,0.0,325,2.0,0.0,1
+Headphones,Anker Soundcore,Smaller,expert_quote,3,4.333333333333333,0.3333333333333333,1.0,84,6.6,0.0,321,2.267,0.333,1
+Headphones,Anker Soundcore,Smaller,faq,3,6.666666666666667,0.0,4.666666666666667,93,6.6,0.0,321,-0.067,0.0,0
+Headphones,Anker Soundcore,Smaller,reviews,3,5.666666666666667,0.0,5.0,100,6.6,0.0,321,0.933,0.0,1
+Headphones,Anker Soundcore,Smaller,spec_table,3,6.666666666666667,0.0,6.0,95,6.6,0.0,321,-0.067,0.0,0
+Headphones,Anker Soundcore,Smaller,stats,3,6.0,0.0,5.0,78,6.6,0.0,321,0.6,0.0,1
+Headphones,Apple,Big,expert_quote,3,1.0,1.0,3.6666666666666665,82,4.0,0.6,347,3.0,0.4,1
+Headphones,Apple,Big,faq,3,3.3333333333333335,0.6666666666666666,3.0,88,4.0,0.6,347,0.667,0.067,1
+Headphones,Apple,Big,reviews,3,3.0,0.6666666666666666,2.6666666666666665,98,4.0,0.6,347,1.0,0.067,1
+Headphones,Apple,Big,spec_table,3,2.3333333333333335,1.0,2.3333333333333335,93,4.0,0.6,347,1.667,0.4,1
+Headphones,Apple,Big,stats,3,3.3333333333333335,0.6666666666666666,6.333333333333333,76,4.0,0.6,347,0.667,0.067,1
+Laptops,Acer,Smaller,expert_quote,3,3.6666666666666665,0.3333333333333333,6.666666666666667,80,6.4,0.0,390,2.733,0.333,1
+Laptops,Acer,Smaller,faq,3,6.0,0.0,5.666666666666667,85,6.4,0.0,390,0.4,0.0,1
+Laptops,Acer,Smaller,reviews,3,6.0,0.0,4.0,95,6.4,0.0,390,0.4,0.0,1
+Laptops,Acer,Smaller,spec_table,3,6.0,0.0,3.6666666666666665,90,6.4,0.0,390,0.4,0.0,1
+Laptops,Acer,Smaller,stats,3,5.0,0.0,3.3333333333333335,74,6.4,0.0,390,1.4,0.0,1
+Laptops,HP,Big,expert_quote,3,3.0,0.6666666666666666,2.0,80,6.2,0.0,354,3.2,0.667,1
+Laptops,HP,Big,faq,3,6.333333333333333,0.0,4.0,85,6.2,0.0,354,-0.133,0.0,0
+Laptops,HP,Big,reviews,3,5.666666666666667,0.0,3.6666666666666665,95,6.2,0.0,354,0.533,0.0,1
+Laptops,HP,Big,spec_table,3,6.666666666666667,0.0,5.333333333333333,90,6.2,0.0,354,-0.467,0.0,0
+Laptops,HP,Big,stats,3,4.0,0.6666666666666666,4.666666666666667,74,6.2,0.0,354,2.2,0.667,1
+Mattresses,Casper,Big,expert_quote,3,3.3333333333333335,0.6666666666666666,5.0,84,6.6,0.0,359,3.267,0.667,1
+Mattresses,Casper,Big,faq,3,6.0,0.0,5.333333333333333,89,6.6,0.0,359,0.6,0.0,1
+Mattresses,Casper,Big,reviews,3,5.666666666666667,0.0,4.666666666666667,99,6.6,0.0,359,0.933,0.0,1
+Mattresses,Casper,Big,spec_table,3,6.0,0.0,3.6666666666666665,94,6.6,0.0,359,0.6,0.0,1
+Mattresses,Casper,Big,stats,3,3.3333333333333335,0.3333333333333333,2.3333333333333335,76,6.6,0.0,359,3.267,0.333,1
+Mattresses,Nectar,Smaller,expert_quote,3,3.3333333333333335,0.6666666666666666,3.6666666666666665,84,5.2,0.0,335,1.867,0.667,1
+Mattresses,Nectar,Smaller,faq,3,5.0,0.0,3.0,89,5.2,0.0,335,0.2,0.0,0
+Mattresses,Nectar,Smaller,reviews,3,4.0,0.3333333333333333,4.333333333333333,99,5.2,0.0,335,1.2,0.333,1
+Mattresses,Nectar,Smaller,spec_table,3,5.0,0.0,2.0,94,5.2,0.0,335,0.2,0.0,0
+Mattresses,Nectar,Smaller,stats,3,2.3333333333333335,0.6666666666666666,4.333333333333333,76,5.2,0.0,335,2.867,0.667,1
+Running shoes,Altra,Smaller,expert_quote,3,1.3333333333333333,1.0,3.6666666666666665,81,6.2,0.0,349,4.867,1.0,1
+Running shoes,Altra,Smaller,faq,3,5.666666666666667,0.0,5.666666666666667,88,6.2,0.0,349,0.533,0.0,1
+Running shoes,Altra,Smaller,reviews,3,3.3333333333333335,0.6666666666666666,5.333333333333333,98,6.2,0.0,349,2.867,0.667,1
+Running shoes,Altra,Smaller,spec_table,3,6.0,0.0,4.666666666666667,92,6.2,0.0,349,0.2,0.0,0
+Running shoes,Altra,Smaller,stats,3,1.3333333333333333,1.0,3.6666666666666665,76,6.2,0.0,349,4.867,1.0,1
+Running shoes,Brooks,Big,expert_quote,3,1.0,1.0,6.0,81,4.0,0.2,337,3.0,0.8,1
+Running shoes,Brooks,Big,faq,3,2.3333333333333335,1.0,5.333333333333333,88,4.0,0.2,337,1.667,0.8,1
+Running shoes,Brooks,Big,reviews,3,2.3333333333333335,0.6666666666666666,6.0,98,4.0,0.2,337,1.667,0.467,1
+Running shoes,Brooks,Big,spec_table,3,2.0,0.6666666666666666,2.6666666666666665,92,4.0,0.2,337,2.0,0.467,1
+Running shoes,Brooks,Big,stats,3,1.0,1.0,4.666666666666667,76,4.0,0.2,337,3.0,0.8,1
+Skincare moisturizers,Clinique,Smaller,expert_quote,3,1.0,1.0,5.333333333333333,84,6.8,0.0,323,5.8,1.0,1
+Skincare moisturizers,Clinique,Smaller,faq,3,7.0,0.0,4.0,90,6.8,0.0,323,-0.2,0.0,0
+Skincare moisturizers,Clinique,Smaller,reviews,3,5.0,0.3333333333333333,2.6666666666666665,100,6.8,0.0,323,1.8,0.333,1
+Skincare moisturizers,Clinique,Smaller,spec_table,3,6.666666666666667,0.0,4.666666666666667,95,6.8,0.0,323,0.133,0.0,0
+Skincare moisturizers,Clinique,Smaller,stats,3,1.0,1.0,3.3333333333333335,78,6.8,0.0,323,5.8,1.0,1
+Skincare moisturizers,Neutrogena,Big,expert_quote,3,1.0,1.0,5.333333333333333,84,4.2,0.4,315,3.2,0.6,1
+Skincare moisturizers,Neutrogena,Big,faq,3,1.6666666666666667,1.0,2.3333333333333335,90,4.2,0.4,315,2.533,0.6,1
+Skincare moisturizers,Neutrogena,Big,reviews,3,1.6666666666666667,1.0,4.0,100,4.2,0.4,315,2.533,0.6,1
+Skincare moisturizers,Neutrogena,Big,spec_table,3,3.6666666666666665,0.3333333333333333,4.666666666666667,95,4.2,0.4,315,0.533,-0.067,1
+Skincare moisturizers,Neutrogena,Big,stats,3,1.0,1.0,6.333333333333333,78,4.2,0.4,315,3.2,0.6,1
+Smartwatches,Amazfit,Smaller,expert_quote,3,5.333333333333333,0.0,4.666666666666667,86,7.0,0.0,347,1.667,0.0,1
+Smartwatches,Amazfit,Smaller,faq,3,7.0,0.0,5.0,90,7.0,0.0,347,0.0,0.0,0
+Smartwatches,Amazfit,Smaller,reviews,3,6.666666666666667,0.0,4.0,100,7.0,0.0,347,0.333,0.0,1
+Smartwatches,Amazfit,Smaller,spec_table,3,7.0,0.0,5.333333333333333,96,7.0,0.0,347,0.0,0.0,0
+Smartwatches,Amazfit,Smaller,stats,3,3.3333333333333335,0.6666666666666666,3.0,78,7.0,0.0,347,3.667,0.667,1
+Smartwatches,Garmin,Big,expert_quote,3,1.0,1.0,3.0,86,3.0,1.0,15,2.0,0.0,1
+Smartwatches,Garmin,Big,faq,3,2.6666666666666665,1.0,4.0,90,3.0,1.0,15,0.333,0.0,1
+Smartwatches,Garmin,Big,reviews,3,2.0,1.0,5.0,100,3.0,1.0,15,1.0,0.0,1
+Smartwatches,Garmin,Big,spec_table,3,2.6666666666666665,1.0,3.6666666666666665,96,3.0,1.0,15,0.333,0.0,1
+Smartwatches,Garmin,Big,stats,3,2.0,1.0,4.666666666666667,78,3.0,1.0,15,1.0,0.0,1
+Vacuum cleaners,Bissell,Smaller,expert_quote,3,2.3333333333333335,0.6666666666666666,3.0,89,7.0,0.0,349,4.667,0.667,1
+Vacuum cleaners,Bissell,Smaller,faq,3,6.0,0.0,4.333333333333333,91,7.0,0.0,349,1.0,0.0,1
+Vacuum cleaners,Bissell,Smaller,reviews,3,3.0,0.6666666666666666,4.0,101,7.0,0.0,349,4.0,0.667,1
+Vacuum cleaners,Bissell,Smaller,spec_table,3,5.0,0.0,2.6666666666666665,99,7.0,0.0,349,2.0,0.0,1
+Vacuum cleaners,Bissell,Smaller,stats,3,2.6666666666666665,0.6666666666666666,4.0,81,7.0,0.0,349,4.333,0.667,1
+Vacuum cleaners,Shark,Big,expert_quote,3,1.3333333333333333,1.0,5.0,89,3.8,0.4,243,2.467,0.6,1
+Vacuum cleaners,Shark,Big,faq,3,3.6666666666666665,0.3333333333333333,4.0,91,3.8,0.4,243,0.133,-0.067,0
+Vacuum cleaners,Shark,Big,reviews,3,1.3333333333333333,1.0,4.666666666666667,101,3.8,0.4,243,2.467,0.6,1
+Vacuum cleaners,Shark,Big,spec_table,3,3.6666666666666665,0.3333333333333333,6.666666666666667,99,3.8,0.4,243,0.133,-0.067,0
+Vacuum cleaners,Shark,Big,stats,3,1.6666666666666667,1.0,2.3333333333333335,81,3.8,0.4,243,2.133,0.6,1
