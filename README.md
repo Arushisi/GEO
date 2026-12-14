@@ -82,7 +82,8 @@ rankproof-geo/
 ├── data/                              # Verified 4-model experiment CSVs (N=380) + stacking (N=123)
 ├── notebooks/
 │   ├── 01_multi_model_geo_analysis.ipynb   # Full statistical & ML analysis notebook
-│   └── 02_data_collection_groq.ipynb       # Reproducible Groq API runner (OpenAI gpt-oss & Qwen)
+│   ├── 02_data_collection_groq.ipynb       # Reproducible Groq API runner (OpenAI gpt-oss & Qwen)
+│   └── 03_iterative_climb_to_1_gptoss.ipynb # Experiment 2: Iterative Climb-to-#1 stacking & cliff test
 ├── figures/                           # Publication-ready charts (PNG)
 ├── docs/                              # GitHub Pages live demo (RankProof Studio + brand showcases)
 ├── huggingface/                       # Phase 2: HF dataset prep, LoRA fine-tuning & Gradio Space
@@ -104,3 +105,6 @@ open docs/index.html
 ```
 
 ---
+
+## Author & Context
+Built by **Arushi Singh** (UW Foster School of Business — MSIS) as an end-to-end applied ML & AI product initiative bridging causal experimentation, LLM evaluation, and pre-publish product design.
